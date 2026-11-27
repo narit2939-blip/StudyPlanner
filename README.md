@@ -1,5 +1,4 @@
-# Studyplanner (studyplan)
-
+# StudyPlanner
 ## Install the dependencies
 
 ```bash
