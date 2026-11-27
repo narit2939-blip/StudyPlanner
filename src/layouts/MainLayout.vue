@@ -36,7 +36,7 @@
       <router-view :key="route.fullPath" />
     </q-page-container>
     <q-footer class="bg-teal-1 text-teal-9 text-center text-caption q-py-xs">
-      {{ appTitle }} · Lab8 968-362 Front-end Development
+      {{ appTitle }}
     </q-footer>
   </q-layout>
 </template>
